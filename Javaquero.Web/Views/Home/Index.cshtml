@@ -40,39 +40,26 @@
 <main class="flex flex-col relative w-full public-main bg-surface min-h-screen">
 <div class="flex flex-col w-full text-on-surface">
 
-  <!-- HERO SECTION -->
-  <section class="relative w-full public-hero overflow-hidden" id="inicio">
-    <img alt="JAVAQUERO Espresso artesanal con crema dorada" class="absolute inset-0 w-full h-full object-cover object-center" src="/img/hero-espresso.jpg"/>
-    <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/75 to-surface/30"></div>
-    <div class="absolute -top-10 left-1/2 -translate-x-1/2 w-80 h-80 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
-
-    <div class="relative z-10 w-full px-space-md pt-space-xl pb-space-2xl md:px-space-xl md:pb-space-3xl md:max-w-6xl md:mx-auto flex flex-col items-center justify-end text-center md:items-start md:text-left">
-      <h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface font-semibold max-w-sm md:max-w-lg mb-space-sm leading-tight">
-        Nobleza, Pasión y <span class="text-primary italic">Tueste Perfecto</span>
-      </h1>
-      <p class="font-body-md text-body-md md:font-body-lg md:text-body-lg text-on-surface-variant max-w-xs md:max-w-md mb-space-lg">
-        Microlotes de estricta altura seleccionados grano a grano. Tostados artesanalmente en pequeños lotes para revelar notas sensoriales inolvidables.
-      </p>
-
-      <div class="w-full flex flex-col gap-space-sm max-w-xs">
-        <a class="w-full py-3.5 px-space-md rounded-full bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-space-xs shadow-[0_0_24px_rgba(212,175,55,0.3)] active:scale-98 transition-all" href="#cafes">
-          <span>Ver Cafés Disponibles</span>
-          <span class="material-symbols-outlined text-lg">arrow_downward</span>
-        </a>
-      </div>
+  <section class="public-hero" id="inicio" aria-labelledby="hero-title">
+    <img class="hero-image" alt="Espresso artesanal con crema dorada en una taza negra" src="/img/hero-espresso.jpg" width="1200" height="896" fetchpriority="high" />
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-content">
+      <h1 id="hero-title">Nobleza, Pasión y <em>Tueste Perfecto</em></h1>
+      <p>Microlotes de estricta altura seleccionados grano a grano. Tostados artesanalmente en pequeños lotes para revelar notas sensoriales inolvidables.</p>
+      <a class="hero-action" href="#cafes">
+        Ver cafés disponibles
+        <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
+      </a>
     </div>
   </section>
 
-  <!-- BANNER NOTA PEDIDOS DIRECTOS -->
-  <div class="mx-space-md mb-space-2xl px-space-md py-space-sm md:max-w-6xl md:mx-auto rounded-xl bg-surface-container flex items-center gap-space-sm shadow-md">
-    <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-      <span class="material-symbols-outlined text-primary text-xl">loyalty</span>
+  <aside class="personal-service" aria-label="Atención personalizada">
+    <span class="material-symbols-outlined personal-service-icon" aria-hidden="true">loyalty</span>
+    <div>
+      <h2>Atención 100% personalizada</h2>
+      <p>Sin carritos automáticos ni intermediarios. Cada pedido se agenda y tuesta directo a través de WhatsApp.</p>
     </div>
-    <div class="flex flex-col text-left">
-      <span class="font-title-md text-title-md text-primary leading-tight">Atención 100% Personalizada</span>
-      <p class="font-body-sm text-body-sm text-on-surface-variant">Sin carritos automáticos ni intermediarios. Cada pedido se agenda y tuesta directo a través de WhatsApp.</p>
-    </div>
-  </div>
+  </aside>
 
   <!-- SECTION: PRODUCTOS (#cafes) -->
   <section class="px-space-md py-space-xl md:max-w-6xl md:mx-auto md:px-space-xl md:py-space-2xl flex flex-col scroll-mt-20" id="cafes">
@@ -166,12 +153,9 @@
   </section>
 
   <!-- SECTION: CONTACTO & CONCIERGE (#contacto) -->
-  <section class="px-space-md py-space-2xl md:max-w-2xl md:mx-auto md:px-space-xl flex flex-col scroll-mt-20" id="contacto">
-    <div class="flex flex-col items-start mb-space-md">
-      <div class="flex items-center gap-space-2xs mb-space-2xs">
-        <span class="material-symbols-outlined text-primary text-sm">support_agent</span>
-        <span class="font-label-md text-label-md uppercase tracking-widest text-primary">Servicio y Cupping</span>
-      </div>
+  <section class="contact-section" id="contacto">
+    <div class="contact-intro">
+
       <h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">
         Contacto
       </h2>
@@ -180,31 +164,31 @@
       </p>
     </div>
 
-    <div class="p-space-md rounded-2xl bg-surface-container flex flex-col gap-space-md mb-space-md shadow-lg">
-      <div class="flex items-start gap-space-sm">
+    <div class="contact-details">
+      <div class="contact-row">
         <span class="material-symbols-outlined text-primary text-xl mt-0.5">schedule</span>
         <div>
           <span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Horario de Atención y Despacho</span>
           <p class="font-body-md text-body-md text-on-surface">Lunes a Sábado: 8:00 AM – 7:00 PM</p>
         </div>
       </div>
-      <div class="flex items-start gap-space-sm">
+      <div class="contact-row">
         <span class="material-symbols-outlined text-primary text-xl mt-0.5">storefront</span>
         <div>
           <span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Tostaduría &amp; Laboratorio</span>
           <p class="font-body-md text-body-md text-on-surface">Santa María de Dota, Costa Rica</p>
         </div>
       </div>
-      <div class="flex items-start gap-space-sm">
+      <div class="contact-row">
         <span class="material-symbols-outlined text-primary text-xl mt-0.5">mark_email_read</span>
         <div>
           <span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Correo Electrónico</span>
-          <p class="font-body-md text-body-md text-on-surface">concierge@javaquero.coffee</p>
+          <a class="contact-email" href="mailto:concierge@javaquero.coffee">concierge@javaquero.coffee</a>
         </div>
       </div>
     </div>
 
-    <a class="w-full py-4 px-space-md rounded-2xl bg-primary text-on-primary font-label-lg text-label-lg uppercase tracking-wider flex items-center justify-center gap-space-xs shadow-[0_0_20px_rgba(212,175,55,0.3)] active:scale-98 transition-all" data-wa-message="Hola Javaquero, quiero comprar café de tueste medio" href="#" rel="noopener noreferrer" target="_blank">
+    <a class="coffee-order contact-action" data-wa-message="Hola Javaquero, quiero comprar café de tueste medio" href="#" rel="noopener noreferrer" target="_blank">
       <span class="material-symbols-outlined text-xl">forum</span>
       <span>Escríbenos por WhatsApp</span>
     </a>
@@ -212,8 +196,8 @@
 
 </div>
 
-<footer class="mt-space-3xl px-space-md pt-space-2xl pb-40 lg:pb-space-3xl bg-surface-container-lowest text-on-surface-variant flex flex-col gap-space-xl">
- <div class="w-full md:max-w-6xl md:mx-auto flex flex-col gap-space-xl md:grid md:grid-cols-3 md:gap-space-2xl">
+<footer class="public-footer">
+ <div class="footer-columns">
   <div class="flex flex-col gap-space-xs">
     <div class="flex items-center gap-space-xs">
       <span class="material-symbols-outlined text-primary">workspace_premium</span>
@@ -222,7 +206,7 @@
     <p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">Micro-lotes selectos y tueste artesanal de alta cuna. La máxima reverencia a la herencia cafetalera y el perfil sensorial supremo.</p>
   </div>
   <div class="py-space-sm md:py-0">
-    <div class="flex flex-col gap-space-2xs p-space-sm rounded-DEFAULT bg-surface-container-low max-w-[10rem]">
+    <div class="footer-origin">
       <span class="font-label-sm text-label-sm text-primary uppercase">Origen</span>
       <span class="font-title-md text-title-md text-on-surface">1,900 msnm</span>
       <span class="font-body-sm text-body-sm text-outline">Estricta Altura</span>
@@ -236,11 +220,11 @@
     </div>
     <div class="flex items-center gap-space-xs">
       <span class="material-symbols-outlined text-base text-primary">mail</span>
-      <span class="font-body-sm text-body-sm text-on-surface">concierge@javaquero.coffee</span>
+      <a class="footer-email" href="mailto:concierge@javaquero.coffee">concierge@javaquero.coffee</a>
     </div>
   </div>
  </div>
-  <div class="pt-space-md flex flex-col gap-space-2xs items-center text-center">
+  <div class="footer-credits">
     <p class="font-label-sm text-label-sm text-outline uppercase tracking-wider">© 2026 Javaquero Specialty Coffee. All rights reserved.</p>
     <p class="font-body-sm text-body-sm text-on-surface-variant">Sitio web desarrollado por <span class="text-primary font-semibold">Abraham Cascante</span>.</p>
   </div>
